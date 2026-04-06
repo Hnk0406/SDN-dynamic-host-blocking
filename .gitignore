@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+
+# VS Code
+.vscode/
+
+# Logs / temp
+*.log
+*.tmp
+
+# Mininet / network temp
+*.pcap
+
+# OS files
+.DS_Store
+Thumbs.db
